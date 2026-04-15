@@ -24,7 +24,7 @@ st.markdown("""
         box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
     }
     </style>
-    """, unsafe_allow_globals=True)
+    """, unsafe_allow_html=True)
 
 # --- HEADER ---
 st.title("⚖️ BMI Calculator by Fandi")
